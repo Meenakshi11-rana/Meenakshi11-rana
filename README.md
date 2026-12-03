@@ -4,7 +4,7 @@
 
 ### Building ideas into practical solutions.
 
-*B.Tech Computer Science (Data Science) student passionate about Software Development, Web Development, AI/ML, and problem-solving.*
+*B.Tech Computer Science (Data Science) student passionate about Software Development, Full Stack Development, AI/ML, and problem-solving.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Meenakshi11-rana)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-4285F4?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Meenakshi11-rana/meenakshi-portfolio)
@@ -18,119 +18,141 @@
 
 ## 👩‍💻 About Me
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
 ### Turning concepts into projects.
 
 Hi! I'm **Meenakshi**, a Computer Science (Data Science) student interested in building useful software applications and exploring intelligent systems.
 
 - 🎓 Pursuing B.Tech in Computer Science (Data Science).
-- 💻 Interested in software and full-stack web development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Practising DSA and solving coding problems.
-- 🚀 Learning by building projects and experimenting with new technologies.
+- 💻 Interested in Software Engineering and Full Stack Development.
+- ☕ Working with Java, Spring Boot, and backend development.
+- 🌐 Exploring React.js and modern web technologies.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🧠 Practising Data Structures and Algorithms.
 
-My goal is to strengthen my fundamentals and turn what I learn into practical, real-world applications.
+My goal is to strengthen my technical fundamentals, build meaningful projects, and develop practical solutions to real-world problems.
 
-</td>
-<td width="40%" valign="top">
+## ⚡ Current Focus
 
-### ⚡ Current Focus
-
-- 🔊 CNN-based audio classification
-- 🔗 Blockchain-based certificate verification
-- 🌐 Full-stack web development
-- 📄 ATS-oriented resume analysis
-- 🧩 DSA with Java
-- 🛠️ Building and improving software projects
-
-</td>
-</tr>
-</table>
+- 🚀 Developing **IntelliHire AI** using Java and Spring Boot.
+- 👁️ Improving **TouchLess**, a computer vision-based interaction system.
+- 🌐 Building full-stack applications.
+- 🤖 Exploring AI/ML and deep learning.
+- 🧩 Practising DSA with Java.
+- 🛠️ Learning software design and backend development.
 
 ---
+
 ## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css&perline=5" alt="Java, Python, JavaScript, HTML and CSS"/>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css&perline=5" alt="Programming languages"/>
 </p>
 
 ### 🌐 Web Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react" alt="React"/>
+<img src="https://skillicons.dev/icons?i=react,spring,bootstrap&perline=5" alt="Web development technologies"/>
 </p>
 
 ### 🗄️ Databases and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&perline=4" alt="MySQL, Git, GitHub and Visual Studio Code"/>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,maven&perline=5" alt="Databases and development tools"/>
 </p>
 
-### 🤖 AI/ML and Emerging Technologies
+### 🤖 AI/ML and Computer Vision
 
-- Python-based development and machine learning fundamentals
-- Convolutional Neural Networks (CNN) for audio classification
-- Blockchain concepts and certificate integrity verification
-- Data analysis and problem-solving
+- Python-based development and machine learning fundamentals.
+- OpenCV and MediaPipe for computer vision.
+- Convolutional Neural Networks (CNN).
+- Audio classification and image processing.
+- Blockchain concepts and cryptographic hashing.
+
+### ⚙️ Backend Development
+
+- Java and Spring Boot.
+- REST API development.
+- JWT Authentication and role-based authorization.
+- MySQL database integration.
+- CRUD operations and backend architecture.
+
+---
+
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### ⭐ 1. IntelliHire AI
 
-### 🔊 EchoNet
+**AI-Powered Recruitment and Job Portal**
+
+A full-stack recruitment platform designed to connect candidates and recruiters through dedicated dashboards and job management features.
+
+**Tech Stack:** Java, Spring Boot, React.js, MySQL, REST APIs, JWT Authentication.
+
+**Key Features:**
+- Separate Candidate and Recruiter authentication.
+- JWT-based authentication and role-based access.
+- Recruiter job creation, management, and deletion.
+- Candidate job search and filtering.
+- MySQL database integration.
+- RESTful backend APIs.
+
+**Status:** Currently Developing.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Project_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Meenakshi11-rana)
+
+### 👁️ 2. TouchLess
+
+**Computer Vision-Based Touchless Human-Computer Interaction**
+
+A Python-based application that enables touchless computer interaction using hand gestures and eye-blink recognition.
+
+**Tech Stack:** Python, OpenCV, MediaPipe, PyAutoGUI, CustomTkinter, Pillow.
+
+**Key Features:**
+- Hand gesture-based scrolling.
+- Eye-blink-based scrolling.
+- Real-time hand landmark detection.
+- Pinch gesture recognition.
+- Interactive desktop interface.
+- Multiple interaction modes.
+
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Meenakshi11-rana/TouchLess)
+
+### 🔊 3. EchoNet
 
 **Audio Classification Using CNN**
 
 An AI/ML project focused on classifying audio using a Convolutional Neural Network.
 
-**Focus areas:** Audio processing, Python, deep learning, and model evaluation.
+**Focus Areas:** Audio processing, Python, deep learning, and model evaluation.
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Meenakshi11-rana/EchoNet-Audio-classification-using-CNN)
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Meenakshi11-rana/EchoNet-Audio-classification-using-CNN)
 
-</td>
-<td width="50%" valign="top">
-
-### 🔗 Pramaanika
+### 🔗 4. Pramaanika
 
 **Blockchain-Based Certificate Verification**
 
 A project focused on certificate integrity and verification using cryptographic hashes and an Ethereum-compatible blockchain.
 
-**Focus areas:** Blockchain, cryptographic hashing, and digital verification.
+**Focus Areas:** Blockchain, cryptographic hashing, and digital verification.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📄 ATS-Optimized Resume Analyzer
+### 📄 5. ATS-Optimized Resume Analyzer
 
 A project focused on analyzing resumes for compatibility with Applicant Tracking Systems (ATS).
 
-**Focus areas:** Python, resume analysis, and text processing.
+**Focus Areas:** Python, resume analysis, NLP, and text processing.
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Meenakshi11-rana/ATS-Optimized-Resume-Analyzer)
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Meenakshi11-rana/ATS-Optimized-Resume-Analyzer)
 
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Personal Portfolio
+### 🌐 6. Personal Portfolio
 
 A personal website showcasing projects, technical skills, and development work.
 
-**Focus areas:** HTML, CSS, and responsive web design.
+**Focus Areas:** HTML, CSS, responsive web design.
 
-[![View Portfolio Repository](https://img.shields.io/badge/View_Portfolio-4285F4?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Meenakshi11-rana/meenakshi-portfolio)
-
-</td>
-</tr>
-</table>
+[![View Portfolio](https://img.shields.io/badge/View_Portfolio-4285F4?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Meenakshi11-rana/meenakshi-portfolio)
 
 ---
 
@@ -176,10 +198,8 @@ I regularly solve coding problems to strengthen my Data Structures and Algorithm
 <div align="center">
 
 <a href="https://leetcode.com/u/Meenakshi110/">
-<img src="https://leetcard.jacoblin.cool/Meenakshi110?theme=dark&font=baloo&ext=heatmap" width="75%" alt="Meenakshi's LeetCode statistics and activity"/>
+<img src="https://leetcard.jacoblin.cool/Meenakshi110?theme=dark&font=baloo&ext=heatmap" width="75%" alt="Meenakshi's LeetCode statistics"/>
 </a>
-
-### 🔥 38-Day LeetCode Streak
 
 **Consistency is the key to mastering DSA!**
 
@@ -199,23 +219,22 @@ I regularly solve coding problems to strengthen my Data Structures and Algorithm
 
 </div>
 
-
-
 ---
 
 ## 🎯 What I'm Working Towards
 
 - Strengthening Data Structures and Algorithms.
-- Building better full-stack applications.
+- Building scalable full-stack applications.
+- Improving Java and Spring Boot development skills.
 - Exploring AI/ML applications through hands-on projects.
-- Improving code quality, project documentation, and software design.
+- Improving code quality, documentation, and software design.
 - Growing through consistent coding and collaborative development.
 
 ---
 
 ## 💬 Ask Me About
 
-`Java` · `Python` · `JavaScript` · `SQL` · `Web Development` · `DSA` · `AI/ML` · `CNN` · `Blockchain`
+`Java` · `Python` · `JavaScript` · `SQL` · `Spring Boot` · `React.js` · `REST APIs` · `DSA` · `AI/ML` · `OpenCV` · `Computer Vision` · `Blockchain`
 
 ---
 
